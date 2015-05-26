@@ -35,7 +35,7 @@ _Namikon tried to swim in lava_. So it might be a good idea to select the correc
 
 **DamageEffects > Amount** Well, the amount of damage. 1.0 equals 1 heart. Some damage sources will ignore armor, so be carefull with those values and test it in singleplayer, or you will most probably one-shot your players
 
-**PotionEffect > PotionID ** The Potion that shall be applied to the player when this item is in his inventory. This can also be used to create a regeneration item. To get the valid potion ID, type _/hazit listpotions_ ingame.
+**PotionEffect > PotionID** The Potion that shall be applied to the player when this item is in his inventory. This can also be used to create a regeneration item. To get the valid potion ID, type _/hazit listpotions_ ingame.
 The mod will warn you about invalid potionIDs when you reload the config
 
 **PotionEffect > TickDuration** The time in ticks the potion effect will resist on the player **once he drops the item**. While the item is in his inventory, the effect will be updated every second to its initial value set here.
