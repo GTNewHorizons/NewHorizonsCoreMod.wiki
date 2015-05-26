@@ -31,7 +31,7 @@ If set to false, you can add something like "lava" and every item, which has any
 - fallingBlock
 
 These sources will also define the message that is shown once the player dies. For example "lava" will display:
-_<player> tried to swim in lava_. So it might be a good idea to select the correct source, otherwise things might get confusing
+_Namikon tried to swim in lava_. So it might be a good idea to select the correct source, otherwise things might get confusing
 
 **DamageEffects > Amount** Well, the amount of damage. 1.0 equals 1 heart. Some damage sources will ignore armor, so be carefull with those values and test it in singleplayer, or you will most probably one-shot your players
 
