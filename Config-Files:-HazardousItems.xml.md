@@ -54,3 +54,7 @@ Sample fluid:
 **ExactNameMatch** Same as for items. Recommended setting: true. Might be enforced for fluids later on
 
 The damage and potion effects are identical with those added for items
+
+
+## Important
+Never will one item be checked for both item-name and fluid content. If it's a fluid container, it's fluid will be checked. If it isn't then the item's name will be checked. Keep that in mind while setting up damage and potion effects
